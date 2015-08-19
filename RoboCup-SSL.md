@@ -4,9 +4,10 @@ A [RoboCup](https://en.wikipedia.org/wiki/RoboCup) é uma competição anual de 
 
 O desafio proposto pela RoboCup tem como objetivo principal:
 
-    "No meio do século 21, uma equipe de futebol de robôs autônomos humanóides deve ganhar
-     um jogo de futebol, seguindo as regras oficiais da FIFA, contra o vencedor da Copa do
-     Mundo mais atual."
+    "No meio do século 21, uma equipe de futebol de robôs
+     autônomos humanóides deve ganhar um jogo de futebol,
+     seguindo as regras oficiais da FIFA, contra o vencedor
+     da Copa do Mundo mais atual."
 
 A competição possui 5 grandes competições principais, cada uma com suas ligas e subligas. A RoboIME participa somente da Small Size League.
 
