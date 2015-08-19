@@ -21,6 +21,6 @@ O jogo de futebol de robôs da SSL acontece com dois times de 6 robôs cada. Cad
 
 Todos os objetos no campo são rastreados por um sistema de visão padronizado que processa os dados fornecidos pelas quatro câmeras localizadas 4m acima do campo. O sistema de visão, chamado [SSL-Vision](http://robocupssl.cpe.ku.ac.th/sslvision), é um projeto open-source mantido pela comunidade da SSL.
 
-Cada equipe deve ter um computador que vai receber os comandos do juíz (à partir de agora chamado de _referee_) e as informações de posição dos robôs via Ethernet. Em geral esses computadores fazem todo o processamente necessário para a coordenação e controle dos robôs. A comunicação com os robôs é feita via wireless.
-
 ![Data Flow](http://robocupssl.cpe.ku.ac.th/_media/dataflow.png)
+
+Cada equipe deve ter um computador que vai receber os comandos do juíz (à partir de agora chamado de _referee_) e as informações de posição dos robôs via Ethernet. Em geral esses computadores fazem todo o processamente necessário para a coordenação e controle dos robôs. A comunicação com os robôs é feita via wireless.
