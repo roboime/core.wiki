@@ -39,6 +39,7 @@ As tecnologias que usamos são:
 - Serviço de gerenciamento de projeto: Trello
 - Software de comunicação: Slack
 - Software de automação de _build_: CMake
+- Software de serialização: Protocol Buffers
 
 Algumas tecnologias que são bem específicas e mais difíceis de se obter referências:
 - (Intel I/O) fork/[pipe](http://linux.die.net/man/7/pipe)/exec/dup2
