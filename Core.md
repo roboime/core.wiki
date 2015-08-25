@@ -43,3 +43,4 @@ As tecnologias que usamos são:
 Algumas tecnologias que são bem específicas e mais difíceis de se obter referências:
 - (Intel I/O) fork/[pipe](http://linux.die.net/man/7/pipe)/exec/dup2
 - (Vision input) UDP ([Tutorial básico e didático de TCP/IP](https://vcansimplify.wordpress.com/2013/03/14/c-socket-tutorial-echo-server/))
+- (Control e Intel I/O) [Thread](http://baptiste-wicht.com/posts/2012/03/cpp11-concurrency-part1-start-threads.html)
