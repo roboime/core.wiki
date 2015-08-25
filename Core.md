@@ -28,6 +28,8 @@ A comunicação é feita através de _pipe_ e é projetada, inicialmente, para f
 Esse componente é responsável por controlar os robôs, fazendo o cálculo de _path planning_ e de controle, e enviar os dados para a transmissão (Tx).
 O _Control_ deve ter um _"clock"_ de 60 Hz, para que os robôs sempre estejam executando ações atualizadas.
 
+-----------------------------
+
 ## Tecnologias
 
 O **Core** necessita de várias tecnologias para que seja manutenível, rápido e bem feito.
