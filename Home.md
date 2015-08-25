@@ -37,7 +37,7 @@ Por ser uma equipe formada por alunos, em geral de graduação, a troca de integ
 
 Para a próxima competição (RoboCup 2016 em Leipzig, Alemanha) queremos estar bem mais preparados, com _hardware_ e _software_ completamente novos e mais bem planejados.
 
-Para saber mais sobre o projeto de software de 2016 basta ir para [[Software-2016]].
+Para saber mais sobre o projeto de software de 2016 basta ir para [[Core]].
 
 Para saber mais sobre o projeto eletrônico basta ir para [[Eletronica]].
 
