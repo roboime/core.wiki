@@ -21,7 +21,7 @@ O Game State é compartilhado com a _Vision_, _Intel I/O_ e _Control_.
 ### [[Intel I/O|Core Intel I/O]]
 
 Esse componente é responsável por iniciar e se comunicar com o(s) processo(s) de **inteligência**.
-A comunicação é feita através de _pipe_ e é projetada, inicialmente, para funcionar somente no \*nix.
+A comunicação é feita através de _pipe_ (_fork_ + _exec_ + _dup2_) e é projetada, inicialmente, para funcionar somente no \*nix.
 
 ### [[Control|Core Control]]
 
