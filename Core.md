@@ -39,5 +39,5 @@ As tecnologias que usamos são:
 - Software de automação de _build_: CMake
 
 Algumas tecnologias que são bem específicas e mais difíceis de se obter referências:
-- (Intel I/O) fork/[pipe|http://linux.die.net/man/7/pipe]/exec/dup2
-- (Vision input) [TCP/IP|https://vcansimplify.wordpress.com/2013/03/14/c-socket-tutorial-echo-server/]
+- (Intel I/O) fork/[pipe](http://linux.die.net/man/7/pipe)/exec/dup2
+- (Vision input) [TCP/IP](https://vcansimplify.wordpress.com/2013/03/14/c-socket-tutorial-echo-server/)
