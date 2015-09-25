@@ -29,16 +29,14 @@ Por ser uma equipe formada por alunos, em geral de graduação, a troca de integ
 
   Após o término da graduação, os alunos participantes da equipe em geral deixam de ser ativos no grupo. Como esses alunos possuem um conhecimento melhor sobre o projeto, sua saída acarreta em uma perda de conhecimento para a equipe como um todo. A falta de uma forma simples de centralização do conhecimento prejudica a equipe todos os anos. (Essa wiki deve ser usada para diminuir, ou até eliminar, essa falta de centralização do conhecimento).
 
-- **Somente alunos de graduação no projeto**
+- **Somente alunos no projeto**
 
-  Os alunos do IME precisam dedicar bastante tempo para, simplesmente, acompanharem o curso, além de terem provas semanalmente, semanas de prova no meio e no fim do período e semanas de instrução militar. Tal carga de estudos em geral desmotiva os alunos a participarem das iniciativas além de afastar os interessados várias vezes no mês devido às atividades obrigatórias. Assim, por não haver a participação de alunos de pós-graduação ou de outros estudiosos, o ritmo das atividades não é constante e a motivação dos alunos é bastante variável.
+  Os alunos do IME precisam dedicar bastante tempo para, simplesmente, acompanharem o curso, além de terem provas semanalmente, semanas de prova no meio e no fim do período e semanas de instrução militar. Tal carga de estudos em geral desmotiva os alunos a participarem das iniciativas além de afastar os interessados várias vezes no mês devido às atividades obrigatórias. Assim, por não haver a participação de professores, o ritmo das atividades não é constante e a motivação dos alunos é bastante variável.
+Entretanto, os membros atuais do projeto tem se empenhado para manter um trabalho constantemente progressivo.
 
 ### Planejamentos para 2016
 
-Para a próxima competição (RoboCup 2016 em Leipzig, Alemanha) queremos estar bem mais preparados, com _hardware_ e _software_ completamente novos e mais bem planejados.
+Para a próxima competição (RoboCup 2016 em Leipzig, Alemanha) queremos estar mais preparados, com _hardware_ e _software_ planejados de maneira correta e clara, facilitando a manutenção e aprimoramento
+do projeto.
 
-Para saber mais sobre o projeto de software de 2016 basta ir para [[Core]].
-
-Para saber mais sobre o projeto eletrônico basta ir para [[Eletronica]].
-
-Para saber mais sobre o projeto mecânico basta ir para [[Mecânica]]. 
+Para saber mais sobre o projeto de software, eletrônico ou mecânico de 2016 basta acessar [[Core]],  [[Eletronica]] ou [[Mecânica]], respectivamente.
